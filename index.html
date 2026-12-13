@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NEGOVA · Negociamos tu carro en inglés por ti</title>
+<meta name="description" content="Negociamos la compra de tu carro en inglés por ti. Tarifa fija de $799, en los 50 estados, por WhatsApp, Zoom o teléfono. Para que el idioma no te cueste miles.">
+<meta property="og:title" content="NEGOVA · Negociamos tu carro en inglés por ti">
+<meta property="og:description" content="Para que el idioma no te cueste miles. Tarifa fija de $799 · Los 50 estados.">
+<meta property="og:image" content="img/og.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0d0d0f">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>
+:root{--negro:#0d0d0f;--negro2:#17171b;--amarillo:#f2c80f;--hueso:#f4efe6;--gris:#a7a29a;--max:1080px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--negro);color:var(--hueso);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:rgba(13,13,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid #222}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+header img{height:34px;width:auto;display:block}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--amarillo);color:var(--negro);font-weight:800;text-decoration:none;border-radius:999px;padding:15px 26px;font-size:17px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:22px;height:22px}
+.btn.sm{padding:10px 18px;font-size:15px}
+.btn.ghost{background:transparent;color:var(--hueso);border:2px solid #3a3a40}
+.hero{padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.kicker{display:inline-block;color:var(--amarillo);font-weight:800;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.02;letter-spacing:-.03em;font-weight:900;margin-bottom:22px}
+h1 em{font-style:normal;color:var(--amarillo)}
+.lead{font-size:19px;color:#d9d3c9;max-width:560px;margin-bottom:30px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:14px;font-weight:600;color:var(--hueso);background:var(--negro2);border:1px solid #2a2a30;border-radius:999px;padding:7px 14px}
+.foto{position:relative}
+.foto img{width:100%;height:auto;display:block;border-radius:22px;border:1px solid #2a2a30}
+.foto .tag{position:absolute;left:16px;bottom:16px;background:var(--amarillo);color:var(--negro);font-weight:800;font-size:14px;padding:8px 14px;border-radius:12px}
+section{padding:64px 0;border-top:1px solid #1f1f24}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.02em;font-weight:900;margin-bottom:14px}
+.sub{color:var(--gris);font-size:18px;max-width:640px;margin-bottom:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--negro2);border:1px solid #26262c;border-radius:18px;padding:26px}
+.card h3{font-size:20px;font-weight:800;margin:12px 0 8px;letter-spacing:-.01em}
+.card p{color:#cfc9bf;font-size:16px}
+.num{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--amarillo);color:var(--negro);font-weight:900;font-size:20px}
+.x{color:#ff6b5b;font-weight:900;font-size:22px}
+.check li{list-style:none;display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #222;font-size:17px}
+.check li:last-child{border-bottom:0}
+.check li::before{content:"";flex:0 0 22px;height:22px;margin-top:2px;border-radius:50%;background:var(--amarillo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%230d0d0f' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.precio{background:var(--hueso);color:var(--negro);border-radius:24px;padding:34px}
+.precio .monto{font-size:72px;font-weight:900;letter-spacing:-.04em;line-height:1}
+.precio .monto small{font-size:20px;font-weight:700;letter-spacing:0;margin-left:6px}
+.precio p{margin:10px 0 20px;color:#3b3833}
+.precio .check li{border-color:#ddd5c7}
+.precio .btn{background:var(--negro);color:var(--amarillo);margin-top:22px;width:100%;justify-content:center}
+.sobre{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:center}
+.sobre img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;border-radius:20px;border:1px solid #2a2a30}
+.redes{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+details{background:var(--negro2);border:1px solid #26262c;border-radius:16px;padding:18px 22px;margin-bottom:12px}
+summary{cursor:pointer;font-weight:800;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:14px}
+summary::after{content:"+";color:var(--amarillo);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:#cfc9bf;margin-top:10px}
+.final{text-align:center;padding:76px 0}
+.final h2{margin-bottom:12px}
+.final .sub{margin:0 auto 28px}
+footer{border-top:1px solid #1f1f24;padding:30px 0 100px;color:var(--gris);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{color:var(--gris)}
+.flotante{position:fixed;right:18px;bottom:18px;z-index:20;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.flotante svg{width:34px;height:34px}
+@media (max-width:860px){
+ .hero{padding:34px 0 48px}
+ .hero .wrap,.two,.sobre{grid-template-columns:1fr}
+ .foto{max-width:420px}
+ .grid3{grid-template-columns:1fr}
+ .sobre img{max-width:260px}
+ header .btn.sm span{display:none}
+ section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="wrap">
+  <a href="#" aria-label="NEGOVA, inicio"><img src="img/logo.svg" alt="NEGOVA · Negociamos tu carro"></a>
+  <a class="btn sm wa" href="https://wa.me/19494001496?text=Hola%20NEGOVA%2C%20quiero%20informaci%C3%B3n%20para%20negociar%20mi%20carro%20%F0%9F%9A%97" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span>WhatsApp</span></a>
+ </div>
+</header>
+
+<main>
+<section class="hero" style="border-top:0">
+ <div class="wrap">
+  <div>
+   <span class="kicker">Negociación de carros en inglés · Los 50 estados</span>
+   <h1>Para que el idioma <em>no te cueste miles.</em></h1>
+   <p class="lead">Nosotros hablamos con el dealer en inglés por ti: el precio, los cargos escondidos y los extras que no necesitas. Y antes de firmar, te explicamos todo en español.</p>
+   <div class="ctas">
+    <a class="btn wa" href="https://wa.me/19494001496?text=Hola%20NEGOVA%2C%20quiero%20informaci%C3%B3n%20para%20negociar%20mi%20carro%20%F0%9F%9A%97" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Escríbenos por WhatsApp</a>
+    <a class="btn ghost" href="#como">Cómo funciona</a>
+   </div>
+   <div class="chips">
+    <span class="chip">Tarifa fija de $799</span>
+    <span class="chip">WhatsApp, Zoom o teléfono</span>
+    <span class="chip">Todo en español</span>
+   </div>
+  </div>
+  <div class="foto">
+   <img src="img/foto.jpg" width="720" height="833" alt="El fundador de NEGOVA hablando a la cámara">
+   <span class="tag">@elautenticokraken</span>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>¿Te suena familiar?</h2>
+  <p class="sub">Comprar carro en otro idioma tiene un costo que nadie te dice.</p>
+  <div class="grid3">
+   <div class="card"><span class="x">✕</span><h3>Cargos sorpresa</h3><p>Te dan un precio y, al momento de firmar, aparecen cargos que nadie te explicó.</p></div>
+   <div class="card"><span class="x">✕</span><h3>Extras que no pediste</h3><p>Garantías, paquetes y protecciones que se suman al pago mensual sin que lo notes.</p></div>
+   <div class="card"><span class="x">✕</span><h3>Firmar sin entender</h3><p>Papeles en inglés, palabras técnicas y prisa. Y firmas sin saber bien qué dice el contrato.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="como">
+ <div class="wrap">
+  <h2>Cómo funciona</h2>
+  <p class="sub">Tres pasos. Tú no tienes que hablar inglés en ningún momento.</p>
+  <div class="grid3">
+   <div class="card"><span class="num">1</span><h3>Escríbenos</h3><p>Por WhatsApp: cuéntanos qué carro buscas, en qué estado vives y cuál es tu presupuesto.</p></div>
+   <div class="card"><span class="num">2</span><h3>Negociamos por ti</h3><p>Hablamos con el dealer en inglés: precio, cargos, extras y condiciones. Tú sigues todo por WhatsApp, Zoom o teléfono.</p></div>
+   <div class="card"><span class="num">3</span><h3>Tú decides</h3><p>Te explicamos la oferta final en español, punto por punto. Firmas solo cuando entiendes todo.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap two">
+  <div>
+   <h2>Lo que revisamos por ti</h2>
+   <p class="sub">Los puntos donde más dinero se pierde al comprar un carro.</p>
+   <ul class="check">
+    <li>El precio del carro, antes de impuestos y cargos</li>
+    <li>Cada cargo y fee de la factura: cuáles son normales y cuáles no</li>
+    <li>Extras y add-ons: qué te conviene y qué puedes rechazar</li>
+    <li>El pago mensual y el plazo, para que sepas cuánto vas a pagar en total</li>
+    <li>El contrato, explicado en español antes de que firmes</li>
+   </ul>
+  </div>
+  <div class="precio" id="precio">
+   <div class="monto">$799<small>tarifa fija</small></div>
+   <p>Un solo precio, sin porcentajes ni sorpresas.</p>
+   <ul class="check">
+    <li>Carros nuevos y usados</li>
+    <li>En los 50 estados</li>
+    <li>Por WhatsApp, Zoom o teléfono</li>
+    <li>Todo explicado en español</li>
+   </ul>
+   <a class="btn wa" href="https://wa.me/19494001496?text=Hola%20NEGOVA%2C%20quiero%20informaci%C3%B3n%20para%20negociar%20mi%20carro%20%F0%9F%9A%97" target="_blank" rel="noopener">Quiero negociar mi carro</a>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap sobre">
+  <img src="img/foto.jpg" width="720" height="833" alt="El fundador de NEGOVA">
+  <div>
+   <span class="kicker">Quién está detrás</span>
+   <h2>Hola, soy @elautenticokraken.</h2>
+   <p class="sub" style="margin-bottom:0">Creé NEGOVA porque vi a demasiadas personas de nuestra comunidad pagar de más por un carro solo porque la negociación era en inglés. En mis videos te explico cómo funcionan los dealers; con NEGOVA, negocio por ti.</p>
+   <div class="redes">
+    <a class="chip" href="https://www.tiktok.com/@elautentic0kraken" target="_blank" rel="noopener">TikTok</a>
+    <a class="chip" href="https://www.instagram.com/elautenticokraken/" target="_blank" rel="noopener">Instagram</a>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <h2>Preguntas frecuentes</h2>
+  <p class="sub">Si tu duda no está aquí, escríbenos por WhatsApp.</p>
+  <details><summary>¿Necesito hablar inglés?</summary><p>No. Nosotros hablamos con el dealer en inglés y a ti te explicamos todo en español.</p></details>
+  <details><summary>¿Funciona si vivo en otro estado?</summary><p>Sí. Trabajamos en los 50 estados, por WhatsApp, Zoom o teléfono.</p></details>
+  <details><summary>¿Cuánto cuesta?</summary><p>Una tarifa fija de $799. No cobramos un porcentaje del carro.</p></details>
+  <details><summary>¿NEGOVA vende carros o da préstamos?</summary><p>No. No somos un dealer ni un prestamista. Te representamos a ti en la negociación.</p></details>
+  <details><summary>¿Cómo empiezo?</summary><p>Escríbenos por WhatsApp con el carro que buscas, tu estado y tu presupuesto. Te respondemos con los siguientes pasos.</p></details>
+ </div>
+</section>
+
+<section class="final">
+ <div class="wrap">
+  <h2>¿Vas a comprar carro?</h2>
+  <p class="sub">Escríbenos antes de ir al dealer. Una conversación puede ahorrarte mucho dinero.</p>
+  <a class="btn wa" href="https://wa.me/19494001496?text=Hola%20NEGOVA%2C%20quiero%20informaci%C3%B3n%20para%20negociar%20mi%20carro%20%F0%9F%9A%97" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>Escríbenos por WhatsApp</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 NEGOVA · Negociamos tu carro</span>
+  <span>WhatsApp y teléfono: <a class="wa" href="https://wa.me/19494001496?text=Hola%20NEGOVA%2C%20quiero%20informaci%C3%B3n%20para%20negociar%20mi%20carro%20%F0%9F%9A%97" target="_blank" rel="noopener">+1 (949) 400-1496</a></span>
+  <a href="privacidad.html">Política de privacidad</a>
+ </div>
+</footer>
+
+<a class="flotante wa" href="https://wa.me/19494001496?text=Hola%20NEGOVA%2C%20quiero%20informaci%C3%B3n%20para%20negociar%20mi%20carro%20%F0%9F%9A%97" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.2 2.2.9 3 1 4.1.8.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a>
+
+<script>
+// Un solo lugar para el número y el mensaje de WhatsApp
+var WA = "https://wa.me/19494001496?text=" + encodeURIComponent("Hola NEGOVA, quiero información para negociar mi carro 🚗");
+document.querySelectorAll("a.wa").forEach(function(a){ a.href = WA; a.target = "_blank"; a.rel = "noopener"; });
+</script>
+</body>
+</html>
