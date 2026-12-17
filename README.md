@@ -4,6 +4,7 @@ Página web de NEGOVA: negociación de compra de carros en inglés para personas
 
 - `index.html`: página principal
 - `servicio.html`: cómo funciona el servicio, precio y reembolsos
+- `checklist.pdf`: checklist gratis antes de ir al dealer (fuente HTML fuera del repo)
 - `privacidad.html`: política de privacidad
 - `img/`: logo, ícono, foto e imagen para compartir
 
