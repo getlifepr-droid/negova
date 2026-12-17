@@ -3,6 +3,7 @@
 Página web de NEGOVA: negociación de compra de carros en inglés para personas de habla hispana en los 50 estados.
 
 - `index.html`: página principal
+- `servicio.html`: cómo funciona el servicio, precio y reembolsos
 - `privacidad.html`: política de privacidad
 - `img/`: logo, ícono, foto e imagen para compartir
 
