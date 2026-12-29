@@ -60,6 +60,12 @@ h2{font-size:clamp(28px,4vw,40px);line-height:1.1;letter-spacing:-.02em;font-wei
 .precio p{margin:10px 0 20px;color:#3b3833}
 .precio .check li{border-color:#ddd5c7}
 .precio .btn{background:var(--negro);color:var(--amarillo);margin-top:22px;width:100%;justify-content:center}
+.planes{gap:22px;align-items:stretch}
+.planes .precio{display:flex;flex-direction:column}
+.planes .precio .btn{margin-top:auto}
+.planes .precio ul{margin-bottom:22px}
+.precio.vip{box-shadow:0 0 0 4px var(--amarillo)}
+.precio .nota{font-size:14px;color:#5a554d;margin:6px 0 0}
 .sobre{display:grid;grid-template-columns:260px 1fr;gap:36px;align-items:center}
 .sobre img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 50%;border-radius:20px;border:1px solid #2a2a30}
 .redes{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
@@ -138,12 +144,12 @@ footer a{color:var(--gris)}
 {"@type":"FAQPage","mainEntity":[
 {"@type": "Question", "name": "¿Quién negocia mi carro?", "acceptedAnswer": {"@type": "Answer", "text": "Somos NEGOVA, un equipo con más de 20 años de experiencia en la industria automotriz como gerente general (GM), gerente de ventas (GSM) y gerente de carros usados de dealers. Y el Kraken, con más de 15 años de experiencia como closer. Conocemos el proceso de la A a la Z, desde adentro, y esa experiencia la usamos para negociar a tu favor."}},
 {"@type": "Question", "name": "¿Necesito hablar inglés?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nosotros hablamos con los dealers en inglés y a ti te explicamos todo en español, por WhatsApp, Zoom o teléfono. Y aunque el dealer hable español, la negociación la hacemos nosotros por ti."}},
-{"@type": "Question", "name": "¿Cuánto cuesta y cuándo se paga?", "acceptedAnswer": {"@type": "Answer", "text": "Es una tarifa fija, no un porcentaje del precio del carro. Comunícate con nosotros: en la consulta gratis te explicamos cómo funciona el servicio, cómo se paga y qué te conviene más según tu caso."}},
-{"@type": "Question", "name": "¿Me devuelven el dinero si cambio de idea?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, si todavía no hemos empezado a contactar dealers, te devolvemos tu primer pago. Y el segundo pago solo se hace cuando escoges una de las ofertas que te conseguimos. Las reglas completas están en la página Cómo funciona el servicio."}},
+{"@type": "Question", "name": "¿Cuánto cuesta y cuándo se paga?", "acceptedAnswer": {"@type": "Answer", "text": "Tenemos dos servicios a precio fijo, no un porcentaje del precio del carro: NEGOVA Completo cuesta $995 y NEGOVA VIP cuesta $1,995. Se paga un depósito de 50% al firmar tu acuerdo de servicio y el otro 50% cuando escoges una de las ofertas que te conseguimos. La consulta es gratis."}},
+{"@type": "Question", "name": "¿Me devuelven el dinero si cambio de idea?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, si todavía no hemos empezado a contactar dealers, te devolvemos tu depósito. Y el otro 50% solo se paga cuando escoges una de las ofertas que te conseguimos. Las reglas completas están en la página Cómo funciona el servicio."}},
 {"@type": "Question", "name": "¿Cómo sé que esto no es una estafa?", "acceptedAnswer": {"@type": "Answer", "text": "Por eso empezamos con una consulta gratis: nos haces todas tus preguntas, nos escuchas, ves que sabemos de lo que hablamos y, solo entonces, decides si pasamos al siguiente paso. Nunca te pedimos dinero para apartar un carro: la compra o el financiamiento del carro se hace directamente con el dealer, al firmar. Y todo queda por escrito."}},
 {"@type": "Question", "name": "¿Me ayudan a escoger qué carro comprar?", "acceptedAnswer": {"@type": "Answer", "text": "¡Absolutamente sí! NEGOVA te ayuda en todo el proceso de compra: desde escoger el carro que más te conviene, si todavía no lo has escogido, hasta que firmas el contrato. Y antes de contratarnos, en la consulta gratis te explicamos dónde puedes ahorrar con NEGOVA, basado en nuestros más de 20 años de experiencia en posiciones gerenciales de dealers."}},
 {"@type": "Question", "name": "¿Trabajan con carros usados?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, nuevos y usados. En los usados revisamos el historial (Carfax o AutoCheck), que el título esté limpio y recomendamos una inspección con un mecánico independiente antes de firmar."}},
-{"@type": "Question", "name": "¿Funciona si vivo en otro estado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Trabajamos en los 50 estados, a distancia. Te orientamos en todo y podemos estar presentes por videollamada, por Zoom, Microsoft Teams o Google Meet, contigo y con el dealer. Si conviene, también buscamos en dealers de estados cercanos. Y si fuera necesario viajar para ayudarte en persona al momento de la compra, estamos disponibles."}},
+{"@type": "Question", "name": "¿Funciona si vivo en otro estado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Trabajamos en los 50 estados, a distancia. Te orientamos en todo y podemos estar presentes por videollamada, por Zoom, Microsoft Teams o Google Meet, contigo y con el dealer. Si conviene, también buscamos en dealers de estados cercanos."}},
 {"@type": "Question", "name": "¿Puedo usarlo para comprarle un carro a mis papás o a un familiar?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Muchas veces el hijo o la hija nos escribe para ayudar a sus papás. Podemos hablar con los dos en el mismo chat o llamada."}},
 {"@type": "Question", "name": "¿Me ayudan con el financiamiento o con el trade-in?", "acceptedAnswer": {"@type": "Answer", "text": "¡Claro que sí! Comparamos la tasa de interés del dealer con otras opciones, como tu banco o una credit union, y negociamos el valor del carro que vas a dar en trade-in. Con experiencia como gerentes de carros usados, sabemos cómo se valora tu carro. (Disclaimer) NEGOVA no presta dinero ni aprueba créditos."}},
 {"@type": "Question", "name": "¿Y si mi carro es un lease y lo quiero comprar?", "acceptedAnswer": {"@type": "Answer", "text": "También te ayudamos: revisamos si te conviene comprarlo, el financiamiento y que no te agreguen extras ni cargos de más. Y si prefieres hacer un lease nuevo en vez de comprar, también lo negociamos."}},
@@ -282,7 +288,7 @@ footer a{color:var(--gris)}
     <li>El contrato, explicado en español antes de que firmes</li>
    </ul>
   </div>
-  <div class="precio" id="precio">
+  <div class="precio">
    <span class="gratis">Consulta gratis</span>
    <div class="monto" style="font-size:46px;line-height:1.05">Llámanos para tu consulta gratis</div>
    <p>Te explicamos cómo funciona nuestro servicio, cómo se paga y cuál es la mejor manera de conseguir tu oferta. Sin compromiso.</p>
@@ -298,11 +304,61 @@ footer a{color:var(--gris)}
  </div>
 </section>
 
+<section id="precio">
+ <div class="wrap">
+  <h2>Dos servicios. Precio fijo.</h2>
+  <p class="sub">No es un porcentaje del precio del carro y no hay cargos escondidos. No recibimos dinero de los dealers: trabajamos solo para ti. La consulta es gratis.</p>
+  <div class="two planes">
+   <div class="precio">
+    <span class="gratis">NEGOVA Completo</span>
+    <div class="monto">$995<small>por un carro</small></div>
+    <p>Lo negociamos todo por ti, de la A a la Z: el precio, tu trade-in, el financiamiento y el contrato.</p>
+    <div class="pagos">
+     <div><b>$497.50</b><span>Depósito de 50% al firmar tu acuerdo</span></div>
+     <div><b>$497.50</b><span>50% cuando escoges tu oferta</span></div>
+    </div>
+    <ul class="check">
+     <li>Consulta inicial: presupuesto, uso del carro y forma de pago</li>
+     <li>Te ayudamos a escoger el carro, nuevo o usado de dealer</li>
+     <li>Contactamos de 5 a 10 dealers en inglés por ti</li>
+     <li>Precio final con impuestos y cargos, por escrito</li>
+     <li>Negociamos el valor de tu trade-in</li>
+     <li>Comparamos la tasa del dealer con la de tu banco</li>
+     <li>Revisamos los extras y te decimos cuáles no necesitas</li>
+     <li>Revisamos el contrato contigo por videollamada antes de firmar</li>
+     <li>Reporte de ahorro al final</li>
+    </ul>
+    <a class="btn wa" href="https://wa.me/19494001496?text=Hola%2C%20me%20interesa%20NEGOVA%20Completo" target="_blank" rel="noopener">Quiero NEGOVA Completo</a>
+   </div>
+   <div class="precio vip">
+    <span class="gratis">NEGOVA VIP</span>
+    <div class="monto">$1,995<small>por un carro</small></div>
+    <p>Para un carro difícil de encontrar, una compra en otro estado o si quieres que estemos contigo en vivo durante toda la firma.</p>
+    <div class="pagos">
+     <div><b>$997.50</b><span>Depósito de 50% al firmar tu acuerdo</span></div>
+     <div><b>$997.50</b><span>50% cuando escoges tu oferta</span></div>
+    </div>
+    <ul class="check">
+     <li>Todo lo de NEGOVA Completo</li>
+     <li>Búsqueda en todo el país para modelos, colores o ediciones difíciles</li>
+     <li>Coordinamos la inspección independiente y el transporte del carro</li>
+     <li>Te acompañamos en vivo por videollamada durante toda la firma</li>
+     <li>Atención prioritaria: respuesta el mismo día</li>
+     <li>Seguimiento de 30 días: placas, título, registro y primer pago</li>
+    </ul>
+    <p class="nota">La inspección y el transporte se pagan aparte, a quien los hace.</p>
+    <a class="btn wa" href="https://wa.me/19494001496?text=Hola%2C%20me%20interesa%20NEGOVA%20VIP" target="_blank" rel="noopener">Quiero NEGOVA VIP</a>
+   </div>
+  </div>
+  <p class="nota" style="color:var(--gris);margin-top:22px">El depósito es solo por nuestro servicio. El carro se lo pagas directamente al dealer, al firmar. Las reglas de pago y devolución están en <a href="servicio.html" style="color:var(--amarillo)">Cómo funciona el servicio</a>.</p>
+ </div>
+</section>
+
 <section id="estados">
  <div class="wrap">
   <div class="card estados">
    <h2>¿Estás en otro estado?</h2>
-   <p>No te preocupes: te damos el mismo servicio estés donde estés, por Zoom, Microsoft Teams, WhatsApp o teléfono. Si lo necesitas, te acompañamos por videollamada en el dealer al momento de firmar. Y si fuera necesario viajar para ayudarte en persona al momento de la compra, estamos disponibles.</p>
+   <p>No te preocupes: te damos el mismo servicio estés donde estés, por Zoom, Microsoft Teams, WhatsApp o teléfono. Si lo necesitas, te acompañamos por videollamada en el dealer al momento de firmar.</p>
    <a class="btn wa" href="https://wa.me/19494001496" target="_blank" rel="noopener">Agenda tu consulta gratis</a>
   </div>
  </div>
@@ -355,12 +411,12 @@ footer a{color:var(--gris)}
   <p class="sub">Si tu duda no está aquí, escríbenos por WhatsApp.</p>
   <details><summary>¿Quién negocia mi carro?</summary><p>Somos NEGOVA, un equipo con más de 20 años de experiencia en la industria automotriz como gerente general (GM), gerente de ventas (GSM) y gerente de carros usados de dealers. Y el Kraken, con más de 15 años de experiencia como closer. Conocemos el proceso de la A a la Z, desde adentro, y esa experiencia la usamos para negociar a tu favor.</p></details>
   <details><summary>¿Necesito hablar inglés?</summary><p>No. Nosotros hablamos con los dealers en inglés y a ti te explicamos todo en español, por WhatsApp, Zoom o teléfono. Y aunque el dealer hable español, la negociación la hacemos nosotros por ti.</p></details>
-  <details><summary>¿Cuánto cuesta y cuándo se paga?</summary><p>Es una tarifa fija, no un porcentaje del precio del carro. Comunícate con nosotros: en la consulta gratis te explicamos cómo funciona el servicio, cómo se paga y qué te conviene más según tu caso.</p></details>
-  <details><summary>¿Me devuelven el dinero si cambio de idea?</summary><p>Sí, si todavía no hemos empezado a contactar dealers, te devolvemos tu primer pago. Y el segundo pago solo se hace cuando escoges una de las ofertas que te conseguimos. Las reglas completas están en la página Cómo funciona el servicio.</p></details>
+  <details><summary>¿Cuánto cuesta y cuándo se paga?</summary><p>Tenemos dos servicios a precio fijo, no un porcentaje del precio del carro: NEGOVA Completo cuesta $995 y NEGOVA VIP cuesta $1,995. Se paga un depósito de 50% al firmar tu acuerdo de servicio y el otro 50% cuando escoges una de las ofertas que te conseguimos. La consulta es gratis.</p></details>
+  <details><summary>¿Me devuelven el dinero si cambio de idea?</summary><p>Sí, si todavía no hemos empezado a contactar dealers, te devolvemos tu depósito. Y el otro 50% solo se paga cuando escoges una de las ofertas que te conseguimos. Las reglas completas están en la página Cómo funciona el servicio.</p></details>
   <details><summary>¿Cómo sé que esto no es una estafa?</summary><p>Por eso empezamos con una consulta gratis: nos haces todas tus preguntas, nos escuchas, ves que sabemos de lo que hablamos y, solo entonces, decides si pasamos al siguiente paso. Nunca te pedimos dinero para apartar un carro: la compra o el financiamiento del carro se hace directamente con el dealer, al firmar. Y todo queda por escrito.</p></details>
   <details><summary>¿Me ayudan a escoger qué carro comprar?</summary><p>¡Absolutamente sí! NEGOVA te ayuda en todo el proceso de compra: desde escoger el carro que más te conviene, si todavía no lo has escogido, hasta que firmas el contrato. Y antes de contratarnos, en la consulta gratis te explicamos dónde puedes ahorrar con NEGOVA, basado en nuestros más de 20 años de experiencia en posiciones gerenciales de dealers.</p></details>
   <details><summary>¿Trabajan con carros usados?</summary><p>Sí, nuevos y usados. En los usados revisamos el historial (Carfax o AutoCheck), que el título esté limpio y recomendamos una inspección con un mecánico independiente antes de firmar.</p></details>
-  <details><summary>¿Funciona si vivo en otro estado?</summary><p>Sí. Trabajamos en los 50 estados, a distancia. Te orientamos en todo y podemos estar presentes por videollamada, por Zoom, Microsoft Teams o Google Meet, contigo y con el dealer. Si conviene, también buscamos en dealers de estados cercanos. Y si fuera necesario viajar para ayudarte en persona al momento de la compra, estamos disponibles.</p></details>
+  <details><summary>¿Funciona si vivo en otro estado?</summary><p>Sí. Trabajamos en los 50 estados, a distancia. Te orientamos en todo y podemos estar presentes por videollamada, por Zoom, Microsoft Teams o Google Meet, contigo y con el dealer. Si conviene, también buscamos en dealers de estados cercanos.</p></details>
   <details><summary>¿Puedo usarlo para comprarle un carro a mis papás o a un familiar?</summary><p>Sí. Muchas veces el hijo o la hija nos escribe para ayudar a sus papás. Podemos hablar con los dos en el mismo chat o llamada.</p></details>
   <details><summary>¿Me ayudan con el financiamiento o con el trade-in?</summary><p>¡Claro que sí! Comparamos la tasa de interés del dealer con otras opciones, como tu banco o una credit union, y negociamos el valor del carro que vas a dar en trade-in. Con experiencia como gerentes de carros usados, sabemos cómo se valora tu carro.</p><p class="disclaimer"><b>(Disclaimer)</b> NEGOVA no presta dinero ni aprueba créditos.</p></details>
   <details><summary>¿Y si mi carro es un lease y lo quiero comprar?</summary><p>También te ayudamos: revisamos si te conviene comprarlo, el financiamiento y que no te agreguen extras ni cargos de más. Y si prefieres hacer un lease nuevo en vez de comprar, también lo negociamos.</p></details>
