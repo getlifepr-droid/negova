@@ -22,6 +22,24 @@ a{color:#f2c80f}
 .top{display:flex;justify-content:space-between;align-items:center}
 .lang{font-weight:800;font-size:14px;color:#f4efe6;text-decoration:none;border:2px solid #3a3a40;border-radius:999px;padding:7px 13px}
 .btn{display:inline-block;background:#f2c80f;color:#0d0d0f;font-weight:800;text-decoration:none;border-radius:999px;padding:14px 24px;margin-top:26px}
+.planes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 10px}
+.plan{border-radius:20px;padding:22px 22px 18px}
+.plan .tag{display:inline-block;font-weight:800;font-size:13px;padding:5px 11px;border-radius:999px;margin-bottom:10px}
+.plan .monto{font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.plan .monto small{font-size:16px;font-weight:700;letter-spacing:0;margin-left:5px}
+.plan .pagos{font-size:14px;margin:8px 0 12px}
+.plan ol,.plan ul{margin:0;padding-left:20px}
+.plan li{margin:5px 0;font-size:15.5px;line-height:1.45}
+.plan .mas{font-size:13.5px;margin:12px 0 0}
+.plan.basico{background:#17171b;border:2px solid #3a3a40}
+.plan.basico .tag{background:#f2c80f;color:#0d0d0f}
+.plan.basico li,.plan.basico .pagos,.plan.basico .mas{color:#cfc9bf}
+.plan.basico li::marker{color:#f2c80f;font-weight:800}
+.plan.vip{background:#f2c80f;color:#0d0d0f}
+.plan.vip .tag{background:#0d0d0f;color:#f2c80f}
+.plan.vip li,.plan.vip .pagos,.plan.vip p{color:#2b2408}
+.plan.vip a{color:#0d0d0f}
+@media (max-width:640px){.planes{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -35,12 +53,37 @@ a{color:#f2c80f}
 <p>NEGOVA negotiates the purchase of your car, new or used, in English on your behalf, for Spanish speakers in all 50 states. We are a team with more than 20 years of experience in the auto industry as dealership general manager (GM), sales manager (GSM) and used-car manager, plus more than 15 years of experience as a closer, and we know the process from A to Z. We work for you, not for the dealer. We are not a dealer, we don't sell cars, and we don't lend money or approve credit.</p>
 
 <h2>How much it costs</h2>
+<p><strong>The consultation is free.</strong> If you hire us, you choose one of these two services:</p>
+<div class="planes">
+<div class="plan basico">
+<span class="tag">NEGOVA Basic</span>
+<div class="monto">$995<small>per car</small></div>
+<p class="pagos">$497.50 when you sign your agreement · $497.50 when you choose your offer</p>
+<ol>
+<li><strong>Consultation:</strong> we confirm your car, your budget, your trade-in and how you'll pay.</li>
+<li><strong>Negotiation:</strong> we talk to several dealers in English and get the final price in writing.</li>
+<li><strong>Your options:</strong> at least 2, explained in Spanish. You choose.</li>
+<li><strong>Dealer details:</strong> when you choose, we give you the dealer, the salesperson and the negotiated price.</li>
+<li><strong>Closing:</strong> we set up the appointment and we're available to make sure everything matches what was agreed.</li>
+</ol>
+<p class="mas">Each step is explained in more detail below, under "What's included".</p>
+</div>
+<div class="plan vip">
+<span class="tag">NEGOVA VIP</span>
+<div class="monto">$1,995<small>per car</small></div>
+<p class="pagos">$997.50 when you sign your agreement · $997.50 when you choose your offer</p>
 <ul>
-<li><strong>Consultation: free.</strong></li>
-<li><strong>NEGOVA Basic: $995</strong> per car. Includes everything explained below under "What's included".</li>
-<li><strong>NEGOVA VIP: $1,995</strong> per car. Includes everything in NEGOVA Basic, plus a nationwide search, live video-call support during the whole signing, priority service (same-day response) and a 30-day follow-up (plates, title, registration and first payment).</li>
+<li><strong>Everything in NEGOVA Basic</strong>, plus:</li>
+<li>Nationwide search for hard-to-find models, colors or editions.</li>
+<li>Live video-call support during the whole signing.</li>
+<li>Priority service: same-day response.</li>
+<li>30-day follow-up: plates, title, registration and first payment.</li>
+</ul>
+</div>
+</div>
+<ul>
 <li>Both are <strong>flat-price</strong>: not a percentage of the car's price, and no hidden fees. It's in writing in your service agreement.</li>
-<li><strong>50% deposit to start</strong>, when you sign your service agreement after the consultation ($497.50 for Basic, $997.50 for VIP).</li>
+<li><strong>50% deposit to start</strong>, when you sign your service agreement after the consultation.</li>
 <li><strong>The other 50% when you choose your option</strong>, before you go sign. At that point we give you the dealer's name, the salesperson, the appointment and the negotiated price in writing.</li>
 </ul>
 <p>The deposit is only for our service. <strong>You pay for the car directly to the dealer</strong>, in person, when you sign. We will never ask you for money to hold a car.</p>

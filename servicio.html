@@ -22,6 +22,24 @@ a{color:#f2c80f}
 .top{display:flex;justify-content:space-between;align-items:center}
 .lang{font-weight:800;font-size:14px;color:#f4efe6;text-decoration:none;border:2px solid #3a3a40;border-radius:999px;padding:7px 13px}
 .btn{display:inline-block;background:#f2c80f;color:#0d0d0f;font-weight:800;text-decoration:none;border-radius:999px;padding:14px 24px;margin-top:26px}
+.planes{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0 10px}
+.plan{border-radius:20px;padding:22px 22px 18px}
+.plan .tag{display:inline-block;font-weight:800;font-size:13px;padding:5px 11px;border-radius:999px;margin-bottom:10px}
+.plan .monto{font-size:44px;font-weight:900;letter-spacing:-.03em;line-height:1}
+.plan .monto small{font-size:16px;font-weight:700;letter-spacing:0;margin-left:5px}
+.plan .pagos{font-size:14px;margin:8px 0 12px}
+.plan ol,.plan ul{margin:0;padding-left:20px}
+.plan li{margin:5px 0;font-size:15.5px;line-height:1.45}
+.plan .mas{font-size:13.5px;margin:12px 0 0}
+.plan.basico{background:#17171b;border:2px solid #3a3a40}
+.plan.basico .tag{background:#f2c80f;color:#0d0d0f}
+.plan.basico li,.plan.basico .pagos,.plan.basico .mas{color:#cfc9bf}
+.plan.basico li::marker{color:#f2c80f;font-weight:800}
+.plan.vip{background:#f2c80f;color:#0d0d0f}
+.plan.vip .tag{background:#0d0d0f;color:#f2c80f}
+.plan.vip li,.plan.vip .pagos,.plan.vip p{color:#2b2408}
+.plan.vip a{color:#0d0d0f}
+@media (max-width:640px){.planes{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -35,12 +53,37 @@ a{color:#f2c80f}
 <p>NEGOVA te ayuda en todo el proceso de compra de un carro, nuevo o usado: desde escogerlo, si todavía no lo has escogido, hasta negociarlo en inglés y firmar, para personas de habla hispana en los 50 estados. Somos un equipo con más de 20 años de experiencia en la industria automotriz como gerente general (GM), gerente de ventas (GSM) y gerente de carros usados de dealers, más de 15 años de experiencia como closer, y conocemos el proceso de la A a la Z. Trabajamos para ti, no para el dealer. No somos un dealer, no vendemos carros y no prestamos dinero ni aprobamos créditos.</p>
 
 <h2>Cuánto cuesta</h2>
+<p><strong>La consulta es gratis.</strong> Si nos contratas, escoges uno de estos dos servicios:</p>
+<div class="planes">
+<div class="plan basico">
+<span class="tag">NEGOVA Básico</span>
+<div class="monto">$995<small>por un carro</small></div>
+<p class="pagos">$497.50 al firmar tu acuerdo · $497.50 cuando escoges tu oferta</p>
+<ol>
+<li><strong>Consulta:</strong> confirmamos tu carro, tu presupuesto, tu trade-in y cómo vas a pagar.</li>
+<li><strong>Negociación:</strong> hablamos en inglés con varios dealers y conseguimos el precio final por escrito.</li>
+<li><strong>Tus opciones:</strong> mínimo 2, explicadas en español. Tú escoges.</li>
+<li><strong>Datos del dealer:</strong> al escoger, te damos el dealer, el vendedor y el precio negociado.</li>
+<li><strong>Cierre:</strong> coordinamos la cita y estamos disponibles para que todo cuadre con lo acordado.</li>
+</ol>
+<p class="mas">Cada paso se explica con más detalle abajo, en «Qué incluye».</p>
+</div>
+<div class="plan vip">
+<span class="tag">NEGOVA VIP</span>
+<div class="monto">$1,995<small>por un carro</small></div>
+<p class="pagos">$997.50 al firmar tu acuerdo · $997.50 cuando escoges tu oferta</p>
 <ul>
-<li><strong>Consulta: gratis.</strong></li>
-<li><strong>NEGOVA Básico: $995</strong> por un carro. Incluye todo lo que se explica abajo en «Qué incluye».</li>
-<li><strong>NEGOVA VIP: $1,995</strong> por un carro. Incluye todo lo de NEGOVA Básico, más búsqueda en todo el país, acompañamiento en vivo por videollamada durante toda la firma, atención prioritaria (respuesta el mismo día) y seguimiento de 30 días (placas, título, registro y primer pago).</li>
+<li><strong>Todo lo de NEGOVA Básico</strong>, más:</li>
+<li>Búsqueda en todo el país para modelos, colores o ediciones difíciles.</li>
+<li>Acompañamiento en vivo por videollamada durante toda la firma.</li>
+<li>Atención prioritaria: respuesta el mismo día.</li>
+<li>Seguimiento de 30 días: placas, título, registro y primer pago.</li>
+</ul>
+</div>
+</div>
+<ul>
 <li>Los dos son de <strong>precio fijo</strong>: no es un porcentaje del precio del carro y no hay cargos escondidos. Queda por escrito en tu acuerdo de servicio.</li>
-<li><strong>Depósito de 50% para empezar</strong>, cuando firmas tu acuerdo de servicio después de la consulta ($497.50 en Básico, $997.50 en VIP).</li>
+<li><strong>Depósito de 50% para empezar</strong>, cuando firmas tu acuerdo de servicio después de la consulta.</li>
 <li><strong>El otro 50% cuando escoges tu opción</strong>, antes de ir a firmar. En ese momento te damos el nombre del dealer, el vendedor, la cita y el precio negociado por escrito.</li>
 </ul>
 <p>El depósito es solo por nuestro servicio. <strong>El carro lo pagas directamente al dealer</strong>, en persona, al firmar. Nunca te pediremos dinero para apartar un carro.</p>
